@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="800.0" prefWidth="750.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.ControllerTela2">
+   <children>
+      <ImageView fitHeight="800.0" fitWidth="750.0" pickOnBounds="true">
+         <image>
+            <Image url="@../assets/background-tela2.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="train1_imagem" fitHeight="40.0" fitWidth="120.0" layoutX="246.0" layoutY="800.0" pickOnBounds="true" rotate="90.0">
+         <image>
+            <Image url="@../assets/trem1.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="train2_imagem" fitHeight="38.0" fitWidth="120.0" layoutX="374.0" layoutY="804.0" pickOnBounds="true" rotate="90.0">
+         <image>
+            <Image url="@../assets/trem2.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="voltarTelaInicial_imagem" fitHeight="57.0" fitWidth="65.0" layoutX="519.0" layoutY="18.0" onMouseClicked="#voltar" opacity="0.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../assets/backBtt.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="resetBtt_imagem" fitHeight="65.0" fitWidth="57.0" layoutX="594.0" layoutY="18.0" onMouseClicked="#resetar" opacity="0.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../assets/resetBtt.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="fecharPrograma_imagem" fitHeight="73.0" fitWidth="65.0" layoutX="659.0" layoutY="14.0" onMouseClicked="#fecharPrograma" opacity="0.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../assets/closeBtt.png" />
+         </image>
+      </ImageView>
+      <ChoiceBox fx:id="choicebox_tela2_1" layoutX="40.0" layoutY="60.0" opacity="0.47" prefHeight="31.0" prefWidth="217.0" style="-fx-background-color: #E1EBE1;" />
+      <ChoiceBox fx:id="choicebox_tela2_2" layoutX="30.0" layoutY="134.0" opacity="0.46" prefHeight="25.0" prefWidth="207.0" style="-fx-background-color: #E1EBE1;" />
+      <Slider fx:id="slider_trem1" layoutX="112.0" layoutY="650.0" prefHeight="18.0" prefWidth="132.0" />
+      <Slider fx:id="slider_trem2" layoutX="531.0" layoutY="650.0" prefHeight="18.0" prefWidth="126.0" />
+   </children>
+</AnchorPane>
